@@ -24,7 +24,7 @@ class Layer extends FlxSprite {
     var smoothing:Float = 0.3;
     var minDistance:Float = 0.5;
 
-    var mouseBuffer:Array<{x:Float, y:Float}> = [];
+    var mouseBuffer:Array<{x:Float, y:Float, ?penPressure:Float}> = [];
     var isDrawing:Bool = false;
     var lastStrokePoint:{x:Float, y:Float};
     
@@ -61,7 +61,7 @@ class Layer extends FlxSprite {
             var localX:Float = world.x - canvas.x;
             var localY:Float = world.y - canvas.y;
                         
-            mouseBuffer.push({x: localX, y: localY});
+            mouseBuffer.push({x: localX, y: localY, penPressure: getPenPressure()});
         }
     }
     
@@ -113,13 +113,30 @@ class Layer extends FlxSprite {
                 this,
                 smoothX,
                 smoothY,
-                FlxMath.bound(canvas.brushSize / 2, 0.1, 200),
+                FlxMath.bound(canvas.brushSize / 2, 0.1, 200) * getPenPressure(),
                 canvas.brushColor
             );
         }
         
         mouseBuffer = [];
     }
+
+	function getPenPressure():Float
+	{
+		final pressure:Float = #if FLX_TOUCH FlxG.touches.getFirst()?.pressure ?? 1.0 #else 1.0 #end;
+
+	    var touchStr:String = 'touch(';
+
+		if (FlxG.touches.getFirst() != null)
+	    	touchStr += 'pressure: ${FlxG.touches.getFirst().pressure}';
+
+	    touchStr += ')';
+
+		trace(touchStr);
+	    trace(pressure);
+
+		return pressure;
+	}
     
     function endStroke() {
         isDrawing = false;
@@ -148,13 +165,13 @@ class Layer extends FlxSprite {
             smoothX += (point.x - smoothX) * smoothing;
             smoothY += (point.y - smoothY) * smoothing;
             
-            addPoint(smoothX, smoothY);
+            addPoint(smoothX, smoothY, point.penPressure);
         }
         
         mouseBuffer = [];
     }
     
-    function addPoint(x:Float, y:Float) {
+    function addPoint(x:Float, y:Float, penPressure:Float = 1.0) {
         var dx:Float = x - lastStrokePoint.x;
         var dy:Float = y - lastStrokePoint.y;
         
@@ -183,7 +200,7 @@ class Layer extends FlxSprite {
                     this,
                     prevX, prevY,
                     px, py,
-                    { color: canvas.brushColor, thickness: canvas.brushSize }
+                    { color: canvas.brushColor, thickness: canvas.brushSize * getPenPressure() }
                 );
             }
             
