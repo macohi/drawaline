@@ -6,7 +6,6 @@ import flixel.system.scaleModes.EditorScaleMode;
 import flixel.util.FlxSignal;
 import lime.app.Application;
 import openfl.display.Sprite;
-
 #if html5
 import js.Browser;
 #end
@@ -14,7 +13,9 @@ import js.Browser;
 class Main extends Sprite
 {
 	public static var instance:Main = null;
+
 	public var windowResized:FlxTypedSignal<Int->Int->Void>;
+
 	public function new()
 	{
 		super();
@@ -28,16 +29,16 @@ class Main extends Sprite
 		FlxG.signals.gameResized.add(_onWindowResize);
 
 		#if html5
-		Browser.window.onresize = function(_) {
-			trace("browser resized: " 
-				+ Browser.window.innerWidth + "x" 
-				+ Browser.window.innerHeight);
+		Browser.window.onresize = function(_)
+		{
+			trace("browser resized: " + Browser.window.innerWidth + "x" + Browser.window.innerHeight);
 			_onWindowResize(Browser.window.innerWidth, Browser.window.innerHeight);
 		};
 		#end
 	}
 
-	function _onWindowResize(nWidth:Int, nHeight:Int) {
+	function _onWindowResize(nWidth:Int, nHeight:Int)
+	{
 		FlxG.resizeGame(nWidth, nHeight);
 		windowResized.dispatch(nWidth, nHeight);
 	}

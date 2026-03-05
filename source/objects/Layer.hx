@@ -194,7 +194,7 @@ class Layer extends FlxSprite
 
 			if (canvas.brushMode == ERASE)
 				erase(px, py);
-            
+
 			if (canvas.brushMode == DRAW)
 				FlxSpriteUtil.drawLine(this, prevX, prevY, px, py, {color: canvas.brushColor, thickness: canvas.brushSize});
 
