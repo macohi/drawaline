@@ -100,4 +100,6 @@ class Constants
 	{
 		return 'assets/data/menubar/$menubar.txt';
 	}
+
+	public static final MENUBAR_TOOLS:Array<Tool> = [Tool.brush, Tool.eraser, Tool.camera_pan,];
 }

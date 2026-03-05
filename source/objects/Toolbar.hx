@@ -1,5 +1,6 @@
 package objects;
 
+import backend.Constants;
 import flixel.FlxCamera;
 import flixel.FlxG;
 import flixel.FlxSprite;
@@ -43,7 +44,7 @@ class Toolbar extends FlxSpriteGroup
 
 		var yPos:Int = toolbarPadding;
 
-		for (button in ['brush', 'eraser', 'camera_pan',])
+		for (button in Constants.MENUBAR_TOOLS)
 		{
 			var object:Button = new Button(toolbarPadding, yPos, '', fullWidth, fullWidth, button.toLowerCase());
 
@@ -52,13 +53,13 @@ class Toolbar extends FlxSpriteGroup
 				PlayState.cameraPanningTool = false;
 				PlayState.middleMousePanning = false;
 
-				switch (button.toLowerCase())
+				switch (button)
 				{
-					case 'brush':
+					case brush:
 						canvas.brushMode = DRAW;
-					case 'eraser':
+					case eraser:
 						canvas.brushMode = ERASE;
-					case 'camera_pan':
+					case camera_pan:
 						canvas.brushMode = NONE;
 						PlayState.cameraPanningTool = true;
 
@@ -71,13 +72,13 @@ class Toolbar extends FlxSpriteGroup
 
 			yPos += Std.int(object.height + toolbarSpacing);
 
-			switch (button.toLowerCase())
+			switch (button)
 			{
-				case 'brush':
+				case brush:
 					brushBtn = object;
-				case 'eraser':
+				case eraser:
 					eraserBtn = object;
-				case 'camera_pan':
+				case camera_pan:
 					cameraPanBtn = object;
 			}
 		}
