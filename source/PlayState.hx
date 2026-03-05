@@ -1,5 +1,7 @@
 package;
 
+import objects.DALText;
+import backend.Constants;
 import lime.utils.Assets;
 import backend.KeybindManager;
 import backend.ProjectHandler;
@@ -8,7 +10,6 @@ import flixel.FlxG;
 import flixel.FlxSprite;
 import flixel.FlxState;
 import flixel.math.FlxPoint;
-import flixel.text.FlxText;
 import flixel.util.FlxColor;
 import lime.app.Application;
 import objects.Canvas;
@@ -39,8 +40,8 @@ class PlayState extends FlxState
 	public static var lastMouseY:Float = 0;
 
 	var infoTextBG:FlxSprite;
-	var infoText:FlxText;
-	var focusedLayerInfo:FlxText;
+	var infoText:DALText;
+	var focusedLayerInfo:DALText;
 
 	var _lastTitle:String = "";
 
@@ -54,7 +55,7 @@ class PlayState extends FlxState
 		hudCamera.bgColor = FlxColor.TRANSPARENT;
 		FlxG.cameras.add(hudCamera, false);
 
-		canvas = new Canvas(640, 480);
+		canvas = new Canvas(Constants.CANVAS_DEFAULT_WIDTH, Constants.CANVAS_DEFAULT_HEIGHT);
 		add(canvas);
 		canvas.screenCenter();
 
@@ -69,15 +70,15 @@ class PlayState extends FlxState
 		infoTextBG.origin.set(0, 0.5);
 		add(infoTextBG);
 
-		focusedLayerInfo = new FlxText(toolbar.toolbarWidth + 10, 32 + 10);
-		focusedLayerInfo.setFormat('assets/data/musticapro.otf', 12, FlxColor.WHITE, LEFT);
+		focusedLayerInfo = new DALText(toolbar.toolbarWidth + 10, 32 + 10);
+		focusedLayerInfo.applyFormatViaData({});
 		focusedLayerInfo.cameras = [hudCamera];
 		add(focusedLayerInfo);
 
 		initMenuBar();
 
-		infoText = new FlxText();
-		infoText.setFormat('assets/data/musticapro.otf', 12, FlxColor.WHITE, LEFT);
+		infoText = new DALText();
+		infoText.applyFormatViaData({});
 		infoText.cameras = [hudCamera];
 		add(infoText);
 
@@ -91,12 +92,19 @@ class PlayState extends FlxState
 
 		ProjectHandler.newProject(canvas, () -> sidebar.layerList.rebuild());
 
+		addKeybindManager();
+	}
+
+	function addKeybindManager()
+	{
 		var keybinds:KeybindManager = new KeybindManager();
+
 		keybinds.addKey([CONTROL, N], () -> ProjectHandler.newProject(canvas, _onProjectChange));
 		keybinds.addKey([CONTROL, O], () -> canvas.loadProject(_onProjectChange, e -> trace("open error: " + e)));
 		keybinds.addKey([CONTROL, S], () -> canvas.saveProject(_onProjectChange));
 		keybinds.addKey([CONTROL, SHIFT, S], () -> ProjectHandler.saveAs(canvas, _onProjectChange));
 		keybinds.addKey([CONTROL, E], () -> canvas.exportToPNG(() -> trace("export completed")));
+
 		add(keybinds);
 	}
 
@@ -106,28 +114,10 @@ class PlayState extends FlxState
 		menuBar.cameras = [hudCamera];
 		add(menuBar);
 
-		var fileMenu = menuBar.addMenu("File", FlxG.width);
-		fileMenu.addItem("New", () -> ProjectHandler.newProject(canvas, _onProjectChange));
-		fileMenu.addItem("Open...", () -> canvas.loadProject(_onProjectChange, e -> trace("open error: " + e)));
-		fileMenu.addItem("Save", () -> canvas.saveProject(_onProjectChange));
-		fileMenu.addItem("Save As", () -> ProjectHandler.saveAs(canvas, _onProjectChange));
-		fileMenu.addItem("Export PNG", () -> canvas.exportToPNG(() -> trace("export completed")));
-
-		var editMenu = menuBar.addMenu("Edit", FlxG.width);
-		editMenu.addItem("Undo", () -> canvas.focusedLayer?.undoLastStroke());
-		editMenu.addItem("Redo", () -> trace("redo not implemented"));
-
-		var viewMenu = menuBar.addMenu("View", FlxG.width);
-		viewMenu.addItem("Toggle smoothing", () -> canvas.antialiasing = !canvas.antialiasing);
-
-		var helpMenu = menuBar.addMenu("Help", FlxG.width);
-		helpMenu.addItem("Controls", () -> Popup.show("Controls", Assets.getText('assets/data/menubar/controls.txt'), [
-			{
-				label: "OK",
-				callback: () -> {}
-			}
-		]));
-		helpMenu.addItem("About", () -> Popup.show("About", Assets.getText('assets/data/menubar/about.txt'), [{label: "OK", callback: () -> {}}]));
+		MenuBar.addMenuBarMenu(menuBar, 'File', FlxG.width, Constants.MENUBAR_MENU_FILE(canvas, _onProjectChange));
+		MenuBar.addMenuBarMenu(menuBar, 'Edit', FlxG.width, Constants.MENUBAR_MENU_EDIT(canvas, _onProjectChange));
+		MenuBar.addMenuBarMenu(menuBar, 'View', FlxG.width, Constants.MENUBAR_MENU_VIEW(canvas, _onProjectChange));
+		MenuBar.addMenuBarMenu(menuBar, 'Help', FlxG.width, Constants.MENUBAR_MENU_HELP(canvas, _onProjectChange));
 	}
 
 	function _onProjectChange()
@@ -138,7 +128,7 @@ class PlayState extends FlxState
 
 	function _updateTitleBar()
 	{
-		var title = 'drawaline - ${canvas.projectFilePath ?? canvas.projectName}';
+		var title = '${Constants.WINDOW_TITLE_PREFIX}${canvas.projectFilePath ?? canvas.projectName}';
 		if (title != _lastTitle)
 		{
 			_lastTitle = title;

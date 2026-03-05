@@ -1,5 +1,6 @@
 package;
 
+import backend.Constants;
 import flixel.FlxG;
 import flixel.FlxGame;
 import flixel.system.scaleModes.EditorScaleMode;
@@ -21,7 +22,7 @@ class Main extends Sprite
 		super();
 		instance = this;
 		windowResized = new FlxTypedSignal();
-		FlxAssets.FONT_DEFAULT = 'assets/data/musticapro.otf';
+		FlxAssets.FONT_DEFAULT = Constants.FONT_MUSTICAPRO;
 		addChild(new FlxGame(0, 0, PlayState, 60, 60, true));
 
 		FlxG.autoPause = false;

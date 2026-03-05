@@ -132,8 +132,22 @@ class MenuDropdown extends FlxSpriteGroup
 	}
 }
 
+typedef MenuBarItemEntry =
+{
+	text:String,
+	onClick:Void->Void,
+}
+
 class MenuBar extends FlxSpriteGroup
 {
+	public static function addMenuBarMenu(menuBar:MenuBar, text:String, screenWidth:Int, entries:Array<MenuBarItemEntry>)
+	{
+		var menu = menuBar.addMenu(text, screenWidth);
+
+		for (entry in entries)
+			menu.addItem(entry.text, entry.onClick);
+	}
+
 	public var bg:FlxSprite;
 
 	var menuButtons:Array<Button> = [];
