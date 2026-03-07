@@ -122,8 +122,10 @@ class Sidebar extends FlxSpriteGroup {
 		yPos += Std.int(colorPaletteLabel.height + sidebarSpacing);
 
 		colorPaletteGrp = new ColorPalette(function(color) {
-			colorPicker.onColorChanged(color);
+			colorPicker.setCursorPosition(color.saturation, color.brightness);
+
 			hueSlider.onChanged(color.hue);
+			colorPicker.onColorChanged(color);
 			
 			colorPicker.selectedColor = color;
 			colorPicker.selectedHue = color.hue;

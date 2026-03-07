@@ -14,7 +14,9 @@ class ColorPicker extends FlxSpriteGroup {
 
 	var isDragging:Bool = false;
 	var gradient:FlxSprite;
+
 	var cursor:FlxSprite;
+
 	var pickerWidth:Int;
 	var pickerHeight:Int;
 
@@ -73,6 +75,11 @@ class ColorPicker extends FlxSpriteGroup {
 		if (onColorChanged != null) {
 			onColorChanged(selectedColor);
 		}
+	}
+
+	public function setCursorPosition(saturation:Float, brightness:Float) {
+		cursor.x = x + (saturation * pickerWidth) - (cursor.width * 0.5);
+		cursor.y = y + ((1 - brightness) * pickerHeight) - (cursor.height * 0.5);
 	}
 
 	public function getColorAt(x:Int, y:Int):FlxColor {
