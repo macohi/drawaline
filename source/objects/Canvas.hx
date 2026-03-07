@@ -11,6 +11,8 @@ import flixel.util.FlxColor;
  * Canvas is an object containing bunch of layers.
  */
 class Canvas extends FlxSpriteGroup {
+	public var colorPalette:String = 'default';
+
 	public var layers:Array<Layer> = [];
 	public var focusedLayer:Layer;
 

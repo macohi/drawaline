@@ -13,7 +13,7 @@ import objects.ui.Button;
 import objects.ui.Slider;
 
 class Sidebar extends FlxSpriteGroup {
-	public var sidebarWidth:Int = 240;
+	public var sidebarWidth:Int = 280;
 	public var sidebarPadding:Int = 20;
 	public var sidebarSpacing:Int = 10;
 	public var sidebarYOffset:Int = 40;
@@ -33,6 +33,10 @@ class Sidebar extends FlxSpriteGroup {
 	var brushLabel:FlxText;
 	var layersLabel:FlxText;
 	var addLayerBtn:Button;
+
+	var colorPaletteLabel:FlxText;
+	var colorPaletteDiv:FlxSprite;
+	var colorPaletteGrp:ColorPalette;
 
 	public var layerList:LayerList;
 
@@ -57,6 +61,9 @@ class Sidebar extends FlxSpriteGroup {
 		addLayerBtn.bgColorDefault = Colors.containerHigh;
 		addLayerBtn.bgColorHovered = Colors.buttonHover;
 		addLayerBtn.bgColorPressed = Colors.buttonPressed;
+
+		colorPaletteLabel.color = Colors.onContainer;
+		colorPaletteDiv.color = Colors.divider;
 	}
 
 	function build() {
@@ -67,11 +74,11 @@ class Sidebar extends FlxSpriteGroup {
 		bg.origin.set(0.5, 0);
 		add(bg);
 
-		var yPos:Int = sidebarPadding;
+		var yPos:Float = 0;
 
 		// color picker row
 		var colorPickerSize:Int = fullWidth - sidebarSpacing - 20;
-		colorPicker = new ColorPicker(sidebarPadding, sidebarPadding, colorPickerSize, colorPickerSize);
+		colorPicker = new ColorPicker(sidebarPadding, yPos, colorPickerSize, colorPickerSize);
 		colorPicker.cameras = [hudCamera];
 		colorPicker.onColorChanged = (color:FlxColor) -> {
 			if (canvas.focusedLayer != null)
@@ -101,6 +108,23 @@ class Sidebar extends FlxSpriteGroup {
 		add(hueSlider);
 
 		yPos += Std.int(hueSlider.height + sidebarSpacing);
+
+		colorPaletteDiv = new FlxSprite(sidebarPadding, yPos).makeGraphic(fullWidth, 1, Colors.divider);
+		add(colorPaletteDiv);
+
+		yPos += Std.int(colorPaletteDiv.height + sidebarSpacing);
+
+		// color palette row
+		colorPaletteLabel = new FlxText(sidebarPadding, yPos, -1, "Color Palette", 12);
+		colorPaletteLabel.color = Colors.onContainer;
+		add(colorPaletteLabel);
+
+		yPos += Std.int(colorPaletteLabel.height + sidebarSpacing);
+
+		colorPaletteGrp = new ColorPalette(canvas.colorPalette, sidebarPadding, yPos);
+		add(colorPaletteGrp);
+
+		yPos += Std.int(colorPaletteGrp.height + sidebarSpacing);
 
 		sliderDiv = new FlxSprite(sidebarPadding, yPos).makeGraphic(fullWidth, 1, Colors.divider);
 		add(sliderDiv);

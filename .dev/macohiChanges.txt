@@ -1,5 +1,0 @@
-These are only changes I figured you'd really wanna know or things that probably needed explanations
-
-- fix: double-save
-
-My formatting probably fucked shit up, sorry :(
