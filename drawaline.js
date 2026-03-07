@@ -3716,7 +3716,7 @@ ManifestResources.init = function(config) {
 	openfl_text_Font.registerFont(_$_$ASSET_$_$OPENFL_$_$flixel_$fonts_$nokiafc22_$ttf);
 	openfl_text_Font.registerFont(_$_$ASSET_$_$OPENFL_$_$flixel_$fonts_$monsterrat_$ttf);
 	var bundle;
-	var data = "{\"name\":null,\"assets\":\"aoy4:pathy36:assets%2Fmusic%2Fmusic-goes-here.txty4:sizezy4:typey4:TEXTy2:idR1y7:preloadtgoR0y36:assets%2Fsounds%2Fsounds-go-here.txtR2zR3R4R5R7R6tgoR0y35:assets%2Fdata%2Fmenubar%2Fabout.txtR2i55R3R4R5R8R6tgoR0y38:assets%2Fdata%2Fmenubar%2Fcontrols.txtR2i184R3R4R5R9R6tgoR0y34:assets%2Fdata%2Fdata-goes-here.txtR2zR3R4R5R10R6tgoR2i210988R3y4:FONTy9:classNamey28:__ASSET__assets_data_jbm_ttfR5y23:assets%2Fdata%2Fjbm.ttfR6tgoR2i427300R3R11R12y35:__ASSET__assets_data_musticapro_otfR5y30:assets%2Fdata%2Fmusticapro.otfR6tgoR0y27:assets%2Fimages%2Ficons.pngR2i2105R3y5:IMAGER5R17R6tgoR2i39706R3y5:MUSICR5y28:flixel%2Fsounds%2Fflixel.mp3y9:pathGroupaR20y28:flixel%2Fsounds%2Fflixel.ogghR6tgoR2i8220R3R19R5y26:flixel%2Fsounds%2Fbeep.mp3R21aR23y26:flixel%2Fsounds%2Fbeep.ogghR6tgoR2i33629R3y5:SOUNDR5R22R21aR20R22hgoR2i6840R3R25R5R24R21aR23R24hgoR2i15744R3R11R12y35:__ASSET__flixel_fonts_nokiafc22_ttfR5y30:flixel%2Ffonts%2Fnokiafc22.ttfR6tgoR2i29724R3R11R12y36:__ASSET__flixel_fonts_monsterrat_ttfR5y31:flixel%2Ffonts%2Fmonsterrat.ttfR6tgoR0y33:flixel%2Fimages%2Fui%2Fbutton.pngR2i222R3R18R5R30R6tgoR0y36:flixel%2Fimages%2Flogo%2Fdefault.pngR2i484R3R18R5R31R6tgoR0y53:flixel%2Fimages%2Ftransitions%2Fdiagonal_gradient.pngR2i730R3R18R5R32R6tgoR0y43:flixel%2Fimages%2Ftransitions%2Fdiamond.pngR2i236R3R18R5R33R6tgoR0y42:flixel%2Fimages%2Ftransitions%2Fsquare.pngR2i209R3R18R5R34R6tgoR0y42:flixel%2Fimages%2Ftransitions%2Fcircle.pngR2i299R3R18R5R35R6tgoR0y48:flixel%2Fflixel-ui%2Fimg%2Fbutton_arrow_left.pngR2i222R3R18R5R36R6tgoR0y44:flixel%2Fflixel-ui%2Fimg%2Fbutton_toggle.pngR2i254R3R18R5R37R6tgoR0y41:flixel%2Fflixel-ui%2Fimg%2Ffinger_big.pngR2i1337R3R18R5R38R6tgoR0y42:flixel%2Fflixel-ui%2Fimg%2Fchrome_flat.pngR2i124R3R18R5R39R6tgoR0y37:flixel%2Fflixel-ui%2Fimg%2Fswatch.pngR2i94R3R18R5R40R6tgoR0y40:flixel%2Fflixel-ui%2Fimg%2Fradio_dot.pngR2i81R3R18R5R41R6tgoR0y40:flixel%2Fflixel-ui%2Fimg%2Fcheck_box.pngR2i101R3R18R5R42R6tgoR0y41:flixel%2Fflixel-ui%2Fimg%2Fcheck_mark.pngR2i97R3R18R5R43R6tgoR0y39:flixel%2Fflixel-ui%2Fimg%2Ftab_back.pngR2i111R3R18R5R44R6tgoR0y37:flixel%2Fflixel-ui%2Fimg%2Fbutton.pngR2i211R3R18R5R45R6tgoR0y43:flixel%2Fflixel-ui%2Fimg%2Ffinger_small.pngR2i157R3R18R5R46R6tgoR0y49:flixel%2Fflixel-ui%2Fimg%2Fbutton_arrow_right.pngR2i238R3R18R5R47R6tgoR0y36:flixel%2Fflixel-ui%2Fimg%2Finvis.pngR2i72R3R18R5R48R6tgoR0y34:flixel%2Fflixel-ui%2Fimg%2Fbox.pngR2i75R3R18R5R49R6tgoR0y43:flixel%2Fflixel-ui%2Fimg%2Fchrome_inset.pngR2i102R3R18R5R50R6tgoR0y42:flixel%2Fflixel-ui%2Fimg%2Fbutton_thin.pngR2i118R3R18R5R51R6tgoR0y34:flixel%2Fflixel-ui%2Fimg%2Ftab.pngR2i106R3R18R5R52R6tgoR0y37:flixel%2Fflixel-ui%2Fimg%2Fchrome.pngR2i135R3R18R5R53R6tgoR0y41:flixel%2Fflixel-ui%2Fimg%2Fminus_mark.pngR2i77R3R18R5R54R6tgoR0y36:flixel%2Fflixel-ui%2Fimg%2Fradio.pngR2i108R3R18R5R55R6tgoR0y46:flixel%2Fflixel-ui%2Fimg%2Fbutton_arrow_up.pngR2i227R3R18R5R56R6tgoR0y38:flixel%2Fflixel-ui%2Fimg%2Fhilight.pngR2i74R3R18R5R57R6tgoR0y44:flixel%2Fflixel-ui%2Fimg%2Ftooltip_arrow.pngR2i176R3R18R5R58R6tgoR0y40:flixel%2Fflixel-ui%2Fimg%2Fplus_mark.pngR2i83R3R18R5R59R6tgoR0y43:flixel%2Fflixel-ui%2Fimg%2Fchrome_light.pngR2i118R3R18R5R60R6tgoR0y44:flixel%2Fflixel-ui%2Fimg%2Fdropdown_mark.pngR2i86R3R18R5R61R6tgoR0y48:flixel%2Fflixel-ui%2Fimg%2Fbutton_arrow_down.pngR2i216R3R18R5R62R6tgoR0y44:flixel%2Fflixel-ui%2Fxml%2Fdefault_popup.xmlR2i1848R3R4R5R63R6tgoR0y53:flixel%2Fflixel-ui%2Fxml%2Fdefault_loading_screen.xmlR2i1953R3R4R5R64R6tgoR0y39:flixel%2Fflixel-ui%2Fxml%2Fdefaults.xmlR2i1263R3R4R5R65R6tgh\",\"rootPath\":null,\"version\":2,\"libraryArgs\":[],\"libraryType\":null}";
+	var data = "{\"name\":null,\"assets\":\"aoy4:pathy36:assets%2Fmusic%2Fmusic-goes-here.txty4:sizezy4:typey4:TEXTy2:idR1y7:preloadtgoR0y36:assets%2Fsounds%2Fsounds-go-here.txtR2zR3R4R5R7R6tgoR0y35:assets%2Fdata%2Fthemes%2Flight.jsonR2i619R3R4R5R8R6tgoR0y34:assets%2Fdata%2Fthemes%2Fnord.jsonR2i619R3R4R5R9R6tgoR0y34:assets%2Fdata%2Fthemes%2Fdark.jsonR2i619R3R4R5R10R6tgoR0y35:assets%2Fdata%2Fmenubar%2Fabout.txtR2i54R3R4R5R11R6tgoR0y38:assets%2Fdata%2Fmenubar%2Fcontrols.txtR2i184R3R4R5R12R6tgoR0y34:assets%2Fdata%2Fdata-goes-here.txtR2zR3R4R5R13R6tgoR2i210988R3y4:FONTy9:classNamey28:__ASSET__assets_data_jbm_ttfR5y23:assets%2Fdata%2Fjbm.ttfR6tgoR2i427300R3R14R15y35:__ASSET__assets_data_musticapro_otfR5y30:assets%2Fdata%2Fmusticapro.otfR6tgoR0y27:assets%2Fimages%2Ficons.pngR2i2105R3y5:IMAGER5R20R6tgoR2i39706R3y5:MUSICR5y28:flixel%2Fsounds%2Fflixel.mp3y9:pathGroupaR23y28:flixel%2Fsounds%2Fflixel.ogghR6tgoR2i8220R3R22R5y26:flixel%2Fsounds%2Fbeep.mp3R24aR26y26:flixel%2Fsounds%2Fbeep.ogghR6tgoR2i33629R3y5:SOUNDR5R25R24aR23R25hgoR2i6840R3R28R5R27R24aR26R27hgoR2i15744R3R14R15y35:__ASSET__flixel_fonts_nokiafc22_ttfR5y30:flixel%2Ffonts%2Fnokiafc22.ttfR6tgoR2i29724R3R14R15y36:__ASSET__flixel_fonts_monsterrat_ttfR5y31:flixel%2Ffonts%2Fmonsterrat.ttfR6tgoR0y33:flixel%2Fimages%2Fui%2Fbutton.pngR2i222R3R21R5R33R6tgoR0y36:flixel%2Fimages%2Flogo%2Fdefault.pngR2i484R3R21R5R34R6tgoR0y53:flixel%2Fimages%2Ftransitions%2Fdiagonal_gradient.pngR2i730R3R21R5R35R6tgoR0y43:flixel%2Fimages%2Ftransitions%2Fdiamond.pngR2i236R3R21R5R36R6tgoR0y42:flixel%2Fimages%2Ftransitions%2Fsquare.pngR2i209R3R21R5R37R6tgoR0y42:flixel%2Fimages%2Ftransitions%2Fcircle.pngR2i299R3R21R5R38R6tgoR0y48:flixel%2Fflixel-ui%2Fimg%2Fbutton_arrow_left.pngR2i222R3R21R5R39R6tgoR0y44:flixel%2Fflixel-ui%2Fimg%2Fbutton_toggle.pngR2i254R3R21R5R40R6tgoR0y41:flixel%2Fflixel-ui%2Fimg%2Ffinger_big.pngR2i1337R3R21R5R41R6tgoR0y42:flixel%2Fflixel-ui%2Fimg%2Fchrome_flat.pngR2i124R3R21R5R42R6tgoR0y37:flixel%2Fflixel-ui%2Fimg%2Fswatch.pngR2i94R3R21R5R43R6tgoR0y40:flixel%2Fflixel-ui%2Fimg%2Fradio_dot.pngR2i81R3R21R5R44R6tgoR0y40:flixel%2Fflixel-ui%2Fimg%2Fcheck_box.pngR2i101R3R21R5R45R6tgoR0y41:flixel%2Fflixel-ui%2Fimg%2Fcheck_mark.pngR2i97R3R21R5R46R6tgoR0y39:flixel%2Fflixel-ui%2Fimg%2Ftab_back.pngR2i111R3R21R5R47R6tgoR0y37:flixel%2Fflixel-ui%2Fimg%2Fbutton.pngR2i211R3R21R5R48R6tgoR0y43:flixel%2Fflixel-ui%2Fimg%2Ffinger_small.pngR2i157R3R21R5R49R6tgoR0y49:flixel%2Fflixel-ui%2Fimg%2Fbutton_arrow_right.pngR2i238R3R21R5R50R6tgoR0y36:flixel%2Fflixel-ui%2Fimg%2Finvis.pngR2i72R3R21R5R51R6tgoR0y34:flixel%2Fflixel-ui%2Fimg%2Fbox.pngR2i75R3R21R5R52R6tgoR0y43:flixel%2Fflixel-ui%2Fimg%2Fchrome_inset.pngR2i102R3R21R5R53R6tgoR0y42:flixel%2Fflixel-ui%2Fimg%2Fbutton_thin.pngR2i118R3R21R5R54R6tgoR0y34:flixel%2Fflixel-ui%2Fimg%2Ftab.pngR2i106R3R21R5R55R6tgoR0y37:flixel%2Fflixel-ui%2Fimg%2Fchrome.pngR2i135R3R21R5R56R6tgoR0y41:flixel%2Fflixel-ui%2Fimg%2Fminus_mark.pngR2i77R3R21R5R57R6tgoR0y36:flixel%2Fflixel-ui%2Fimg%2Fradio.pngR2i108R3R21R5R58R6tgoR0y46:flixel%2Fflixel-ui%2Fimg%2Fbutton_arrow_up.pngR2i227R3R21R5R59R6tgoR0y38:flixel%2Fflixel-ui%2Fimg%2Fhilight.pngR2i74R3R21R5R60R6tgoR0y44:flixel%2Fflixel-ui%2Fimg%2Ftooltip_arrow.pngR2i176R3R21R5R61R6tgoR0y40:flixel%2Fflixel-ui%2Fimg%2Fplus_mark.pngR2i83R3R21R5R62R6tgoR0y43:flixel%2Fflixel-ui%2Fimg%2Fchrome_light.pngR2i118R3R21R5R63R6tgoR0y44:flixel%2Fflixel-ui%2Fimg%2Fdropdown_mark.pngR2i86R3R21R5R64R6tgoR0y48:flixel%2Fflixel-ui%2Fimg%2Fbutton_arrow_down.pngR2i216R3R21R5R65R6tgoR0y44:flixel%2Fflixel-ui%2Fxml%2Fdefault_popup.xmlR2i1848R3R4R5R66R6tgoR0y53:flixel%2Fflixel-ui%2Fxml%2Fdefault_loading_screen.xmlR2i1953R3R4R5R67R6tgoR0y39:flixel%2Fflixel-ui%2Fxml%2Fdefaults.xmlR2i1263R3R4R5R68R6tgh\",\"rootPath\":null,\"version\":2,\"libraryArgs\":[],\"libraryType\":null}";
 	var manifest = lime_utils_AssetManifest.parse(data,ManifestResources.rootPath);
 	var library = lime_utils_AssetLibrary.fromManifest(manifest);
 	lime_utils_Assets.registerLibrary("default",library);
@@ -4982,7 +4982,8 @@ PlayState.prototype = $extend(flixel_FlxState.prototype,{
 		this.add(this.sidebar);
 		this.toolbar = new objects_Toolbar(this.canvas,this.hudCamera);
 		this.add(this.toolbar);
-		this.infoTextBG = new flixel_FlxSprite().makeGraphic(1,30,backend_Colors.container);
+		this.infoTextBG = new flixel_FlxSprite().makeGraphic(1,30);
+		this.infoTextBG.set_color(backend_Colors.container);
 		this.infoTextBG.set_cameras([this.hudCamera]);
 		var x = 0;
 		var y = 0.5;
@@ -5021,7 +5022,7 @@ PlayState.prototype = $extend(flixel_FlxState.prototype,{
 		});
 		keybinds.addKey([17,79],function() {
 			_gthis.canvas.loadProject($bind(_gthis,_gthis._onProjectChange),function(e) {
-				haxe_Log.trace("open error: " + e,{ fileName : "source/PlayState.hx", lineNumber : 94, className : "PlayState", methodName : "create"});
+				haxe_Log.trace("open error: " + e,{ fileName : "source/PlayState.hx", lineNumber : 96, className : "PlayState", methodName : "create"});
 			});
 		});
 		keybinds.addKey([17,83],function() {
@@ -5032,10 +5033,21 @@ PlayState.prototype = $extend(flixel_FlxState.prototype,{
 		});
 		keybinds.addKey([17,69],function() {
 			_gthis.canvas.exportToPNG(function() {
-				haxe_Log.trace("export completed",{ fileName : "source/PlayState.hx", lineNumber : 97, className : "PlayState", methodName : "create"});
+				haxe_Log.trace("export completed",{ fileName : "source/PlayState.hx", lineNumber : 99, className : "PlayState", methodName : "create"});
 			});
 		});
+		keybinds.addKey([17,86],$bind(this,this._handlePaste));
 		this.add(keybinds);
+		backend_Colors.onThemeChanged.add($bind(this,this.updateColors));
+	}
+	,updateColors: function() {
+		flixel_FlxG.camera.bgColor = backend_Colors.surface;
+		this.infoTextBG.set_color(backend_Colors.container);
+		this.infoText.set_color(backend_Colors.textPrimary);
+		this.focusedLayerInfo.set_color(backend_Colors.textPrimary);
+	}
+	,_handlePaste: function() {
+		haxe_Log.trace(lime_system_Clipboard.get_text(),{ fileName : "source/PlayState.hx", lineNumber : 113, className : "PlayState", methodName : "_handlePaste"});
 	}
 	,initMenuBar: function() {
 		var _gthis = this;
@@ -5048,7 +5060,7 @@ PlayState.prototype = $extend(flixel_FlxState.prototype,{
 		});
 		fileMenu.addItem("Open...",function() {
 			_gthis.canvas.loadProject($bind(_gthis,_gthis._onProjectChange),function(e) {
-				haxe_Log.trace("open error: " + e,{ fileName : "source/PlayState.hx", lineNumber : 108, className : "PlayState", methodName : "initMenuBar"});
+				haxe_Log.trace("open error: " + e,{ fileName : "source/PlayState.hx", lineNumber : 123, className : "PlayState", methodName : "initMenuBar"});
 			});
 		});
 		fileMenu.addItem("Save",function() {
@@ -5059,7 +5071,7 @@ PlayState.prototype = $extend(flixel_FlxState.prototype,{
 		});
 		fileMenu.addItem("Export PNG",function() {
 			_gthis.canvas.exportToPNG(function() {
-				haxe_Log.trace("export completed",{ fileName : "source/PlayState.hx", lineNumber : 111, className : "PlayState", methodName : "initMenuBar"});
+				haxe_Log.trace("export completed",{ fileName : "source/PlayState.hx", lineNumber : 126, className : "PlayState", methodName : "initMenuBar"});
 			});
 		});
 		var editMenu = this.menuBar.addMenu("Edit",flixel_FlxG.width);
@@ -5070,12 +5082,24 @@ PlayState.prototype = $extend(flixel_FlxState.prototype,{
 			}
 		});
 		editMenu.addItem("Redo",function() {
-			haxe_Log.trace("redo not implemented",{ fileName : "source/PlayState.hx", lineNumber : 115, className : "PlayState", methodName : "initMenuBar"});
+			haxe_Log.trace("redo not implemented",{ fileName : "source/PlayState.hx", lineNumber : 130, className : "PlayState", methodName : "initMenuBar"});
 		});
 		var viewMenu = this.menuBar.addMenu("View",flixel_FlxG.width);
 		viewMenu.addItem("Toggle smoothing",function() {
 			_gthis.canvas.set_antialiasing(!_gthis.canvas.antialiasing);
 		});
+		var themeMenu = viewMenu.addSubmenu("Theme");
+		var _g = 0;
+		var _g1 = backend_Colors.getThemes();
+		while(_g < _g1.length) {
+			var theme = [_g1[_g]];
+			++_g;
+			themeMenu.addItem(theme[0],(function(theme) {
+				return function() {
+					backend_Colors.loadTheme(theme[0]);
+				};
+			})(theme));
+		}
 		var helpMenu = this.menuBar.addMenu("Help",flixel_FlxG.width);
 		helpMenu.addItem("Controls",function() {
 			objects_ui_Popup.show("Controls",lime_utils_Assets.getText("assets/data/menubar/controls.txt"),[{ label : "OK", callback : function() {
@@ -5838,9 +5862,119 @@ Xml.prototype = {
 	}
 	,__class__: Xml
 };
+var flixel_util_FlxTypedSignal = {};
+flixel_util_FlxTypedSignal.__properties__ = {get_dispatch:"get_dispatch"};
+flixel_util_FlxTypedSignal.add = function(this1,listener) {
+	this1.add(listener);
+};
+flixel_util_FlxTypedSignal.addOnce = function(this1,listener) {
+	this1.addOnce(listener);
+};
+flixel_util_FlxTypedSignal.remove = function(this1,listener) {
+	this1.remove(listener);
+};
+flixel_util_FlxTypedSignal.has = function(this1,listener) {
+	return this1.has(listener);
+};
+flixel_util_FlxTypedSignal.removeAll = function(this1) {
+	this1.removeAll();
+};
+flixel_util_FlxTypedSignal.destroy = function(this1) {
+	this1.destroy();
+};
+flixel_util_FlxTypedSignal.get_dispatch = function(this1) {
+	return this1.dispatch;
+};
+flixel_util_FlxTypedSignal.toSignal0 = function(signal) {
+	return new flixel_util__$FlxSignal_FlxSignal0();
+};
+flixel_util_FlxTypedSignal.toSignal1 = function(signal) {
+	return new flixel_util__$FlxSignal_FlxSignal1();
+};
+flixel_util_FlxTypedSignal.toSignal2 = function(signal) {
+	return new flixel_util__$FlxSignal_FlxSignal2();
+};
+flixel_util_FlxTypedSignal.toSignal3 = function(signal) {
+	return new flixel_util__$FlxSignal_FlxSignal3();
+};
+flixel_util_FlxTypedSignal.toSignal4 = function(signal) {
+	return new flixel_util__$FlxSignal_FlxSignal4();
+};
 var backend_Colors = function() { };
 $hxClasses["backend.Colors"] = backend_Colors;
 backend_Colors.__name__ = "backend.Colors";
+backend_Colors.getThemes = function() {
+	var themes = ["dark","light"];
+	return themes;
+};
+backend_Colors.loadTheme = function(name) {
+	var json = null;
+	var path = "assets/data/themes/" + name + ".json";
+	if(name == "dark" || name == "light") {
+		try {
+			var raw = lime_utils_Assets.getText(path);
+			if(raw != null) {
+				json = JSON.parse(raw);
+			}
+		} catch( _g ) {
+			var e = haxe_Exception.caught(_g);
+			haxe_Log.trace("failed to load theme \"" + name + "\": " + Std.string(e),{ fileName : "source/backend/Colors.hx", lineNumber : 85, className : "backend.Colors", methodName : "loadTheme"});
+		}
+	} else {
+		haxe_Log.trace("custom colors isn't supported on this target, falling back to dark",{ fileName : "source/backend/Colors.hx", lineNumber : 102, className : "backend.Colors", methodName : "loadTheme"});
+	}
+	if(json == null) {
+		haxe_Log.trace("falling back to dark theme.",{ fileName : "source/backend/Colors.hx", lineNumber : 107, className : "backend.Colors", methodName : "loadTheme"});
+		if(name != "dark") {
+			backend_Colors.loadTheme("dark");
+		}
+		return;
+	}
+	backend_Colors.apply(json);
+	backend_Colors.currentTheme = name;
+	haxe_Log.trace("theme \"" + name + "\" loaded.",{ fileName : "source/backend/Colors.hx", lineNumber : 115, className : "backend.Colors", methodName : "loadTheme"});
+	backend_Colors.onThemeChanged.dispatch();
+};
+backend_Colors.apply = function(j) {
+	var v = Reflect.field(j,"surface");
+	backend_Colors.surface = v == null ? backend_Colors.surface : flixel_util_FlxColor.fromString(v);
+	var v = Reflect.field(j,"border");
+	backend_Colors.border = v == null ? backend_Colors.border : flixel_util_FlxColor.fromString(v);
+	var v = Reflect.field(j,"container");
+	backend_Colors.container = v == null ? backend_Colors.container : flixel_util_FlxColor.fromString(v);
+	var v = Reflect.field(j,"containerHigh");
+	backend_Colors.containerHigh = v == null ? backend_Colors.containerHigh : flixel_util_FlxColor.fromString(v);
+	var v = Reflect.field(j,"onContainer");
+	backend_Colors.onContainer = v == null ? backend_Colors.onContainer : flixel_util_FlxColor.fromString(v);
+	var v = Reflect.field(j,"canvasCheckerLight");
+	backend_Colors.canvasCheckerLight = v == null ? backend_Colors.canvasCheckerLight : flixel_util_FlxColor.fromString(v);
+	var v = Reflect.field(j,"canvasCheckerDark");
+	backend_Colors.canvasCheckerDark = v == null ? backend_Colors.canvasCheckerDark : flixel_util_FlxColor.fromString(v);
+	var v = Reflect.field(j,"buttonHover");
+	backend_Colors.buttonHover = v == null ? backend_Colors.buttonHover : flixel_util_FlxColor.fromString(v);
+	var v = Reflect.field(j,"buttonPressed");
+	backend_Colors.buttonPressed = v == null ? backend_Colors.buttonPressed : flixel_util_FlxColor.fromString(v);
+	var v = Reflect.field(j,"sliderFill");
+	backend_Colors.sliderFill = v == null ? backend_Colors.sliderFill : flixel_util_FlxColor.fromString(v);
+	var v = Reflect.field(j,"sliderBg");
+	backend_Colors.sliderBg = v == null ? backend_Colors.sliderBg : flixel_util_FlxColor.fromString(v);
+	var v = Reflect.field(j,"accent");
+	backend_Colors.accent = v == null ? backend_Colors.accent : flixel_util_FlxColor.fromString(v);
+	var v = Reflect.field(j,"disabled");
+	backend_Colors.disabled = v == null ? backend_Colors.disabled : flixel_util_FlxColor.fromString(v);
+	var v = Reflect.field(j,"disabledText");
+	backend_Colors.disabledText = v == null ? backend_Colors.disabledText : flixel_util_FlxColor.fromString(v);
+	var v = Reflect.field(j,"divider");
+	backend_Colors.divider = v == null ? backend_Colors.divider : flixel_util_FlxColor.fromString(v);
+	var v = Reflect.field(j,"overlay");
+	backend_Colors.overlay = v == null ? backend_Colors.overlay : flixel_util_FlxColor.fromString(v);
+	var v = Reflect.field(j,"textPrimary");
+	backend_Colors.textPrimary = v == null ? backend_Colors.textPrimary : flixel_util_FlxColor.fromString(v);
+	var v = Reflect.field(j,"textSecondary");
+	backend_Colors.textSecondary = v == null ? backend_Colors.textSecondary : flixel_util_FlxColor.fromString(v);
+	var v = Reflect.field(j,"textDisabled");
+	backend_Colors.textDisabled = v == null ? backend_Colors.textDisabled : flixel_util_FlxColor.fromString(v);
+};
 var backend_KeybindManager = function() {
 	this.keybinds = [];
 	flixel_FlxBasic.call(this);
@@ -61436,44 +61570,6 @@ var flixel_util_FlxSaveStatus = $hxEnums["flixel.util.FlxSaveStatus"] = { __enam
 	,ERROR: ($_=function(msg) { return {_hx_index:4,msg:msg,__enum__:"flixel.util.FlxSaveStatus",toString:$estr}; },$_._hx_name="ERROR",$_.__params__ = ["msg"],$_)
 };
 flixel_util_FlxSaveStatus.__constructs__ = [flixel_util_FlxSaveStatus.EMPTY,flixel_util_FlxSaveStatus.BOUND,flixel_util_FlxSaveStatus.SAVE_ERROR,flixel_util_FlxSaveStatus.LOAD_ERROR,flixel_util_FlxSaveStatus.ERROR];
-var flixel_util_FlxTypedSignal = {};
-flixel_util_FlxTypedSignal.__properties__ = {get_dispatch:"get_dispatch"};
-flixel_util_FlxTypedSignal.add = function(this1,listener) {
-	this1.add(listener);
-};
-flixel_util_FlxTypedSignal.addOnce = function(this1,listener) {
-	this1.addOnce(listener);
-};
-flixel_util_FlxTypedSignal.remove = function(this1,listener) {
-	this1.remove(listener);
-};
-flixel_util_FlxTypedSignal.has = function(this1,listener) {
-	return this1.has(listener);
-};
-flixel_util_FlxTypedSignal.removeAll = function(this1) {
-	this1.removeAll();
-};
-flixel_util_FlxTypedSignal.destroy = function(this1) {
-	this1.destroy();
-};
-flixel_util_FlxTypedSignal.get_dispatch = function(this1) {
-	return this1.dispatch;
-};
-flixel_util_FlxTypedSignal.toSignal0 = function(signal) {
-	return new flixel_util__$FlxSignal_FlxSignal0();
-};
-flixel_util_FlxTypedSignal.toSignal1 = function(signal) {
-	return new flixel_util__$FlxSignal_FlxSignal1();
-};
-flixel_util_FlxTypedSignal.toSignal2 = function(signal) {
-	return new flixel_util__$FlxSignal_FlxSignal2();
-};
-flixel_util_FlxTypedSignal.toSignal3 = function(signal) {
-	return new flixel_util__$FlxSignal_FlxSignal3();
-};
-flixel_util_FlxTypedSignal.toSignal4 = function(signal) {
-	return new flixel_util__$FlxSignal_FlxSignal4();
-};
 var flixel_util__$FlxSignal_FlxSignalHandler = function(listener,dispatchOnce) {
 	this.dispatchOnce = false;
 	this.listener = listener;
@@ -81749,7 +81845,7 @@ var lime_utils_AssetCache = function() {
 	this.audio = new haxe_ds_StringMap();
 	this.font = new haxe_ds_StringMap();
 	this.image = new haxe_ds_StringMap();
-	this.version = 395999;
+	this.version = 228275;
 };
 $hxClasses["lime.utils.AssetCache"] = lime_utils_AssetCache;
 lime_utils_AssetCache.__name__ = "lime.utils.AssetCache";
@@ -84048,12 +84144,18 @@ var objects_Canvas = function(width,height) {
 	this.layerGroup = new flixel_group_FlxTypedSpriteGroup();
 	this.layerGroup.setPosition(this.borderThickness,this.borderThickness);
 	this.add(this.layerGroup);
+	backend_Colors.onThemeChanged.add($bind(this,this.updateColors));
 };
 $hxClasses["objects.Canvas"] = objects_Canvas;
 objects_Canvas.__name__ = "objects.Canvas";
 objects_Canvas.__super__ = flixel_group_FlxTypedSpriteGroup;
 objects_Canvas.prototype = $extend(flixel_group_FlxTypedSpriteGroup.prototype,{
-	addLayer: function(focus) {
+	updateColors: function() {
+		this.backgroundCheckerLight = backend_Colors.canvasCheckerLight;
+		this.backgroundCheckerDark = backend_Colors.canvasCheckerDark;
+		this._initBackground();
+	}
+	,addLayer: function(focus) {
 		if(focus == null) {
 			focus = false;
 		}
@@ -84198,9 +84300,20 @@ objects_Canvas.prototype = $extend(flixel_group_FlxTypedSpriteGroup.prototype,{
 		this.add(this.border);
 	}
 	,_initBackground: function() {
+		haxe_Log.trace("generating checker background",{ fileName : "source/objects/Canvas.hx", lineNumber : 234, className : "objects.Canvas", methodName : "_initBackground"});
+		var previousPosition = -1;
+		if(this.background != null) {
+			previousPosition = this.group.members.indexOf(this.background);
+			this.background.destroy();
+			this.remove(this.background);
+		}
 		this.background = flixel_addons_display_FlxGridOverlay.create(20,20,this.canvasWidth,this.canvasHeight,true,this.backgroundCheckerLight,this.backgroundCheckerDark);
 		this.background.setPosition(this.borderThickness,this.borderThickness);
-		this.add(this.background);
+		if(previousPosition == -1) {
+			this.add(this.background);
+		} else {
+			this.insert(previousPosition,this.background);
+		}
 	}
 	,__class__: objects_Canvas
 });
@@ -84531,16 +84644,22 @@ var objects_LayerList = function(x,y,width,height,canvas) {
 	this.canvas = canvas;
 	this.listWidth = width;
 	this.listHeight = height;
-	var bg = new flixel_FlxSprite().makeGraphic(width,height,backend_Colors.containerHigh);
-	this.add(bg);
+	this.bg = new flixel_FlxSprite().makeGraphic(width,height);
+	this.bg.set_color(backend_Colors.containerHigh);
+	this.add(this.bg);
 	this.itemContainer = new flixel_group_FlxTypedSpriteGroup();
 	this.add(this.itemContainer);
+	backend_Colors.onThemeChanged.add($bind(this,this.updateColors));
 };
 $hxClasses["objects.LayerList"] = objects_LayerList;
 objects_LayerList.__name__ = "objects.LayerList";
 objects_LayerList.__super__ = flixel_group_FlxTypedSpriteGroup;
 objects_LayerList.prototype = $extend(flixel_group_FlxTypedSpriteGroup.prototype,{
-	rebuild: function() {
+	updateColors: function() {
+		this.bg.set_color(backend_Colors.containerHigh);
+		this.rebuild();
+	}
+	,rebuild: function() {
 		var _g = 0;
 		var _g1 = this.layerItems;
 		while(_g < _g1.length) {
@@ -84718,15 +84837,29 @@ var objects_Sidebar = function(canvas,hudCamera) {
 	this.hudCamera = hudCamera;
 	this.set_cameras([hudCamera]);
 	this.build();
+	backend_Colors.onThemeChanged.add($bind(this,this.refreshColors));
 };
 $hxClasses["objects.Sidebar"] = objects_Sidebar;
 objects_Sidebar.__name__ = "objects.Sidebar";
 objects_Sidebar.__super__ = flixel_group_FlxTypedSpriteGroup;
 objects_Sidebar.prototype = $extend(flixel_group_FlxTypedSpriteGroup.prototype,{
-	build: function() {
+	refreshColors: function() {
+		flixel_FlxG.camera.bgColor = backend_Colors.surface;
+		this.bg.set_color(backend_Colors.container);
+		this.sliderDiv.set_color(backend_Colors.divider);
+		this.layersDiv.set_color(backend_Colors.divider);
+		this.brushLabel.set_color(backend_Colors.onContainer);
+		this.brushSizeIndicator.set_color(backend_Colors.onContainer);
+		this.layersLabel.set_color(backend_Colors.onContainer);
+		this.addLayerBtn.bgColorDefault = backend_Colors.containerHigh;
+		this.addLayerBtn.bgColorHovered = backend_Colors.buttonHover;
+		this.addLayerBtn.bgColorPressed = backend_Colors.buttonPressed;
+	}
+	,build: function() {
 		var _gthis = this;
 		var fullWidth = this.sidebarWidth - this.sidebarPadding * 2;
-		this.bg = new flixel_FlxSprite().makeGraphic(this.sidebarWidth,1,backend_Colors.container);
+		this.bg = new flixel_FlxSprite().makeGraphic(this.sidebarWidth,1);
+		this.bg.set_color(backend_Colors.container);
 		var x = 0.5;
 		var y = 0;
 		if(y == null) {
@@ -84765,19 +84898,19 @@ objects_Sidebar.prototype = $extend(flixel_group_FlxTypedSpriteGroup.prototype,{
 		};
 		this.add(this.hueSlider);
 		yPos += this.hueSlider.get_height() + this.sidebarSpacing | 0;
-		var sliderDiv = new flixel_FlxSprite(this.sidebarPadding,yPos).makeGraphic(fullWidth,1,backend_Colors.divider);
-		this.add(sliderDiv);
-		yPos += sliderDiv.get_height() + this.sidebarSpacing | 0;
-		var brushLabel = new flixel_text_FlxText(this.sidebarPadding,yPos,-1,"Brush Size",12);
-		brushLabel.set_color(backend_Colors.onContainer);
-		this.add(brushLabel);
+		this.sliderDiv = new flixel_FlxSprite(this.sidebarPadding,yPos).makeGraphic(fullWidth,1,backend_Colors.divider);
+		this.add(this.sliderDiv);
+		yPos += this.sliderDiv.get_height() + this.sidebarSpacing | 0;
+		this.brushLabel = new flixel_text_FlxText(this.sidebarPadding,yPos,-1,"Brush Size",12);
+		this.brushLabel.set_color(backend_Colors.onContainer);
+		this.add(this.brushLabel);
 		this.brushSizeIndicator = new flixel_text_FlxText(fullWidth,yPos + 2,-1,"" + this.canvas.brushSize + "px",10);
 		var fh = this.brushSizeIndicator;
 		fh.set_x(fh.x - this.brushSizeIndicator.get_width());
 		this.brushSizeIndicator.set_color(backend_Colors.onContainer);
 		this.brushSizeIndicator.set_alpha(0.7);
 		this.add(this.brushSizeIndicator);
-		this.brushSizeSlider = new objects_ui_Slider(this.sidebarPadding,yPos + brushLabel.get_height(),fullWidth,10);
+		this.brushSizeSlider = new objects_ui_Slider(this.sidebarPadding,yPos + this.brushLabel.get_height(),fullWidth,10);
 		this.brushSizeSlider.set_cameras([this.hudCamera]);
 		this.brushSizeSlider.min = 0;
 		this.brushSizeSlider.max = 100;
@@ -84794,26 +84927,26 @@ objects_Sidebar.prototype = $extend(flixel_group_FlxTypedSpriteGroup.prototype,{
 			}
 		};
 		this.add(this.brushSizeSlider);
-		yPos += this.brushSizeSlider.get_height() + brushLabel.get_height() + this.sidebarSpacing | 0;
-		var layersDiv = new flixel_FlxSprite(this.sidebarPadding,yPos).makeGraphic(fullWidth,1,backend_Colors.divider);
-		this.add(layersDiv);
-		yPos += layersDiv.get_height() + this.sidebarSpacing | 0;
-		var layersLabel = new flixel_text_FlxText(this.sidebarPadding,yPos,-1,"Layers",12);
-		layersLabel.set_color(backend_Colors.onContainer);
-		this.add(layersLabel);
-		yPos += layersLabel.get_height() + 5 | 0;
+		yPos += this.brushSizeSlider.get_height() + this.brushLabel.get_height() + this.sidebarSpacing | 0;
+		this.layersDiv = new flixel_FlxSprite(this.sidebarPadding,yPos).makeGraphic(fullWidth,1,backend_Colors.divider);
+		this.add(this.layersDiv);
+		yPos += this.layersDiv.get_height() + this.sidebarSpacing | 0;
+		this.layersLabel = new flixel_text_FlxText(this.sidebarPadding,yPos,-1,"Layers",12);
+		this.layersLabel.set_color(backend_Colors.onContainer);
+		this.add(this.layersLabel);
+		yPos += this.layersLabel.get_height() + 5 | 0;
 		this.layerList = new objects_LayerList(this.sidebarPadding,yPos,fullWidth,200,this.canvas);
 		this.layerList.set_cameras([this.hudCamera]);
 		this.layerList.rebuild();
 		this.add(this.layerList);
 		yPos += this.layerList.get_height() + this.sidebarSpacing | 0;
-		var addLayerBtn = new objects_ui_Button(this.sidebarPadding,yPos,"+ Add Layer",fullWidth,25);
-		addLayerBtn.set_cameras([this.hudCamera]);
-		addLayerBtn.onClick = function() {
+		this.addLayerBtn = new objects_ui_Button(this.sidebarPadding,yPos,"+ Add Layer",fullWidth,25);
+		this.addLayerBtn.set_cameras([this.hudCamera]);
+		this.addLayerBtn.onClick = function() {
 			_gthis.canvas.addLayer(true);
 			_gthis.layerList.rebuild();
 		};
-		this.add(addLayerBtn);
+		this.add(this.addLayerBtn);
 		this.bottomGroup = new flixel_group_FlxTypedSpriteGroup();
 		this.bottomGroup.set_cameras([this.hudCamera]);
 		var yPosBtm = 0;
@@ -84821,7 +84954,7 @@ objects_Sidebar.prototype = $extend(flixel_group_FlxTypedSpriteGroup.prototype,{
 		save.set_cameras([this.hudCamera]);
 		save.onClick = function() {
 			_gthis.canvas.saveProject(function() {
-				haxe_Log.trace("Project saved!",{ fileName : "source/objects/Sidebar.hx", lineNumber : 154, className : "objects.Sidebar", methodName : "build"});
+				haxe_Log.trace("Project saved!",{ fileName : "source/objects/Sidebar.hx", lineNumber : 174, className : "objects.Sidebar", methodName : "build"});
 			});
 		};
 		this.bottomGroup.add(save);
@@ -84832,7 +84965,7 @@ objects_Sidebar.prototype = $extend(flixel_group_FlxTypedSpriteGroup.prototype,{
 			_gthis.canvas.loadProject(function() {
 				_gthis.layerList.rebuild();
 			},function(error) {
-				haxe_Log.trace("Load error: " + error,{ fileName : "source/objects/Sidebar.hx", lineNumber : 163, className : "objects.Sidebar", methodName : "build"});
+				haxe_Log.trace("Load error: " + error,{ fileName : "source/objects/Sidebar.hx", lineNumber : 183, className : "objects.Sidebar", methodName : "build"});
 			});
 		};
 		this.bottomGroup.add(load);
@@ -84841,7 +84974,7 @@ objects_Sidebar.prototype = $extend(flixel_group_FlxTypedSpriteGroup.prototype,{
 		$export.set_cameras([this.hudCamera]);
 		$export.onClick = function() {
 			_gthis.canvas.exportToPNG(function() {
-				haxe_Log.trace("PNG exported!",{ fileName : "source/objects/Sidebar.hx", lineNumber : 170, className : "objects.Sidebar", methodName : "build"});
+				haxe_Log.trace("PNG exported!",{ fileName : "source/objects/Sidebar.hx", lineNumber : 190, className : "objects.Sidebar", methodName : "build"});
 			});
 		};
 		this.bottomGroup.add($export);
@@ -84857,6 +84990,7 @@ objects_Sidebar.prototype = $extend(flixel_group_FlxTypedSpriteGroup.prototype,{
 	,__class__: objects_Sidebar
 });
 var objects_Toolbar = function(canvas,hudCamera) {
+	this.buttons = [];
 	this.toolbarYOffset = 40;
 	this.toolbarSpacing = 10;
 	this.toolbarPadding = 6;
@@ -84866,15 +85000,29 @@ var objects_Toolbar = function(canvas,hudCamera) {
 	this.hudCamera = hudCamera;
 	this.set_cameras([hudCamera]);
 	this.build();
+	backend_Colors.onThemeChanged.add($bind(this,this.updateColors));
 };
 $hxClasses["objects.Toolbar"] = objects_Toolbar;
 objects_Toolbar.__name__ = "objects.Toolbar";
 objects_Toolbar.__super__ = flixel_group_FlxTypedSpriteGroup;
 objects_Toolbar.prototype = $extend(flixel_group_FlxTypedSpriteGroup.prototype,{
-	build: function() {
+	updateColors: function() {
+		this.bg.set_color(backend_Colors.container);
+		var _g = 0;
+		var _g1 = this.buttons;
+		while(_g < _g1.length) {
+			var button = _g1[_g];
+			++_g;
+			button.bgColorDefault = backend_Colors.containerHigh;
+			button.bgColorHovered = backend_Colors.buttonHover;
+			button.bgColorPressed = backend_Colors.buttonPressed;
+		}
+	}
+	,build: function() {
 		var _gthis = this;
 		var fullWidth = this.toolbarWidth - this.toolbarPadding * 2;
-		this.bg = new flixel_FlxSprite().makeGraphic(this.toolbarWidth,1,backend_Colors.container);
+		this.bg = new flixel_FlxSprite().makeGraphic(this.toolbarWidth,1);
+		this.bg.set_color(backend_Colors.container);
 		var x = 0.5;
 		var y = 0;
 		if(y == null) {
@@ -84912,6 +85060,7 @@ objects_Toolbar.prototype = $extend(flixel_group_FlxTypedSpriteGroup.prototype,{
 					}
 				};
 			})(button);
+			this.buttons.push(object);
 			this.add(object);
 			yPos += object.get_height() + this.toolbarSpacing | 0;
 			switch(button[0].toLowerCase()) {
@@ -85014,10 +85163,10 @@ objects_ui_Button.prototype = $extend(flixel_group_FlxTypedSpriteGroup.prototype
 			return;
 		}
 		if(this.label != null) {
-			this.label.set_color(-1);
+			this.label.set_color(backend_Colors.textPrimary);
 		}
 		if(this.icon != null) {
-			this.icon.set_color(-1);
+			this.icon.set_color(backend_Colors.textPrimary);
 		}
 		this.isHovered = flixel_FlxG.mouse.overlaps(this.bg,this.get_cameras()[0]);
 		if(this.isHovered && flixel_FlxG.mouse._leftButton.current == 2) {
@@ -85077,6 +85226,7 @@ var objects_ui_MenuItem = function(x,y,text,width,height,parent) {
 		width = 150;
 	}
 	this.isHovered = false;
+	this.submenu = null;
 	this.onClick = null;
 	flixel_group_FlxTypedSpriteGroup.call(this,x,y);
 	this.itemWidth = width;
@@ -85085,26 +85235,41 @@ var objects_ui_MenuItem = function(x,y,text,width,height,parent) {
 	this.bg = new flixel_FlxSprite();
 	this.bg.makeGraphic(width,height,-1);
 	this.add(this.bg);
-	this.label = new flixel_text_FlxText(8,0,width - 16,text);
+	this.label = new flixel_text_FlxText(8,0,width - 24,text);
 	this.label.setFormat(flixel_system_FlxAssets.FONT_DEFAULT,11,backend_Colors.onContainer,"left");
 	this.label.set_y((height - this.label.get_height()) / 2);
 	this.add(this.label);
+	this.arrow = new flixel_text_FlxText(width - 16,0,12,">");
+	this.arrow.setFormat(flixel_system_FlxAssets.FONT_DEFAULT,11,backend_Colors.textSecondary,"right");
+	this.arrow.set_y((height - this.arrow.get_height()) / 2);
+	this.arrow.set_visible(false);
+	this.add(this.arrow);
+	backend_Colors.onThemeChanged.add($bind(this,this.updateColors));
 };
 $hxClasses["objects.ui.MenuItem"] = objects_ui_MenuItem;
 objects_ui_MenuItem.__name__ = "objects.ui.MenuItem";
 objects_ui_MenuItem.__super__ = flixel_group_FlxTypedSpriteGroup;
 objects_ui_MenuItem.prototype = $extend(flixel_group_FlxTypedSpriteGroup.prototype,{
-	update: function(elapsed) {
+	updateColors: function() {
+		this.label.set_color(backend_Colors.textPrimary);
+		this.arrow.set_color(backend_Colors.textSecondary);
+	}
+	,update: function(elapsed) {
 		flixel_group_FlxTypedSpriteGroup.prototype.update.call(this,elapsed);
 		this.isHovered = flixel_FlxG.mouse.overlaps(this.bg,this.get_cameras()[0]);
 		if(this.isHovered) {
 			this.bg.set_color(backend_Colors.buttonHover);
-			if(flixel_FlxG.mouse._leftButton.current == 2 && this.onClick != null) {
-				this.onClick();
-				this.parent.hide();
+			if(this.submenu != null) {
+				this.parent.openSubmenu(this);
+			}
+			if(flixel_FlxG.mouse._leftButton.current == 2) {
+				if(this.submenu == null && this.onClick != null) {
+					this.onClick();
+					this.parent.closeChain();
+				}
 			}
 		} else {
-			this.bg.set_color(backend_Colors.container);
+			this.bg.set_color(this.submenu != null && this.parent.activeItem == this ? backend_Colors.buttonPressed : backend_Colors.container);
 		}
 	}
 	,__class__: objects_ui_MenuItem
@@ -85113,6 +85278,8 @@ var objects_ui_MenuDropdown = function(x,y,width) {
 	if(width == null) {
 		width = 150;
 	}
+	this.parentDropdown = null;
+	this.activeItem = null;
 	this.items = [];
 	flixel_group_FlxTypedSpriteGroup.call(this,x,y);
 	this.dropdownWidth = width;
@@ -85136,37 +85303,113 @@ objects_ui_MenuDropdown.__name__ = "objects.ui.MenuDropdown";
 objects_ui_MenuDropdown.__super__ = flixel_group_FlxTypedSpriteGroup;
 objects_ui_MenuDropdown.prototype = $extend(flixel_group_FlxTypedSpriteGroup.prototype,{
 	addItem: function(text,onClick) {
-		var itemY = this.dropdownHeight;
-		var item = new objects_ui_MenuItem(0,itemY,text,this.dropdownWidth,28,this);
-		item.set_cameras(this.get_cameras());
+		var item = this._makeItem(text);
 		item.onClick = onClick;
+		return item;
+	}
+	,addSubmenu: function(text,width) {
+		if(width == null) {
+			width = 150;
+		}
+		var item = this._makeItem(text);
+		item.arrow.set_visible(true);
+		var sub = new objects_ui_MenuDropdown(0,0,width);
+		sub.parentDropdown = this;
+		sub.set_cameras(this.get_cameras());
+		item.submenu = sub;
+		if(this._onSubmenuCreated != null) {
+			this._onSubmenuCreated(sub);
+		}
+		return sub;
+	}
+	,_onSubmenuCreated: function(sub) {
+	}
+	,openSubmenu: function(item) {
+		if(this.activeItem == item) {
+			return;
+		}
+		if(this.activeItem != null) {
+			this.activeItem.submenu.hide();
+		}
+		this.activeItem = item;
+		var sub = item.submenu;
+		sub.set_x(this.x + this.dropdownWidth);
+		sub.set_y(this.y + (item.y - this.y));
+		sub.show();
+	}
+	,show: function() {
+		this.set_active(this.set_visible(true));
+		var _g = 0;
+		var _g1 = this.items;
+		while(_g < _g1.length) {
+			var item = _g1[_g];
+			++_g;
+			item.arrow.set_visible(item.submenu != null);
+		}
+	}
+	,hide: function() {
+		if(this.activeItem != null) {
+			this.activeItem.submenu.hide();
+			this.activeItem = null;
+		}
+		this.set_active(this.set_visible(false));
+	}
+	,closeChain: function() {
+		this.hide();
+		if(this.parentDropdown != null) {
+			this.parentDropdown.closeChain();
+		}
+	}
+	,_makeItem: function(text) {
+		var item = new objects_ui_MenuItem(0,this.dropdownHeight,text,this.dropdownWidth,28,this);
+		item.set_cameras(this.get_cameras());
 		this.items.push(item);
 		this.add(item);
 		this.dropdownHeight += 28;
 		this.bg.scale.set_y(this.dropdownHeight);
 		return item;
 	}
-	,show: function() {
-		this.set_active(this.set_visible(true));
-	}
-	,hide: function() {
-		this.set_active(this.set_visible(false));
-	}
 	,update: function(elapsed) {
 		flixel_group_FlxTypedSpriteGroup.prototype.update.call(this,elapsed);
-		var mouseOverDropdown = false;
+		if(flixel_FlxG.mouse._leftButton.current != 2) {
+			return;
+		}
+		var mouseOverSelf = false;
 		var _g = 0;
 		var _g1 = this.items;
 		while(_g < _g1.length) {
 			var item = _g1[_g];
 			++_g;
 			if(flixel_FlxG.mouse.overlaps(item.bg,this.get_cameras()[0])) {
-				mouseOverDropdown = true;
+				mouseOverSelf = true;
+				break;
 			}
 		}
-		if(flixel_FlxG.mouse._leftButton.current == 2 && !mouseOverDropdown) {
+		var mouseOverActiveSub = false;
+		if(this.activeItem != null) {
+			mouseOverActiveSub = this._overlapsSubmenuChain(this.activeItem.submenu);
+		}
+		if(!mouseOverSelf && !mouseOverActiveSub) {
 			this.hide();
 		}
+	}
+	,_overlapsSubmenuChain: function(sub) {
+		if(sub == null || !sub.visible) {
+			return false;
+		}
+		var _g = 0;
+		var _g1 = sub.items;
+		while(_g < _g1.length) {
+			var item = _g1[_g];
+			++_g;
+			if(flixel_FlxG.mouse.overlaps(item.bg,this.get_cameras()[0])) {
+				return true;
+			}
+		}
+		if(sub.activeItem != null) {
+			return this._overlapsSubmenuChain(sub.activeItem.submenu);
+		}
+		return false;
 	}
 	,__class__: objects_ui_MenuDropdown
 });
@@ -85177,7 +85420,8 @@ var objects_ui_MenuBar = function(x,y,screenWidth) {
 	this.menuButtons = [];
 	flixel_group_FlxTypedSpriteGroup.call(this,x,y);
 	this.bg = new flixel_FlxSprite();
-	this.bg.makeGraphic(1,1,backend_Colors.container);
+	this.bg.makeGraphic(1,1);
+	this.bg.set_color(backend_Colors.container);
 	var x = 0;
 	var y = 0;
 	if(y == null) {
@@ -85197,20 +85441,37 @@ var objects_ui_MenuBar = function(x,y,screenWidth) {
 	}
 	this.bg.scale.set(x,y);
 	this.add(this.bg);
+	backend_Colors.onThemeChanged.add($bind(this,this.updateColors));
 };
 $hxClasses["objects.ui.MenuBar"] = objects_ui_MenuBar;
 objects_ui_MenuBar.__name__ = "objects.ui.MenuBar";
 objects_ui_MenuBar.__super__ = flixel_group_FlxTypedSpriteGroup;
 objects_ui_MenuBar.prototype = $extend(flixel_group_FlxTypedSpriteGroup.prototype,{
-	addMenu: function(text,screenWidth) {
+	updateColors: function() {
+		this.bg.set_color(backend_Colors.container);
+		var _g = 0;
+		var _g1 = this.menuButtons;
+		while(_g < _g1.length) {
+			var button = _g1[_g];
+			++_g;
+			button.bgColorDefault = backend_Colors.container;
+			button.bgColorHovered = backend_Colors.containerHigh;
+			button.bgColorPressed = backend_Colors.buttonPressed;
+		}
+	}
+	,addMenu: function(text,screenWidth) {
 		var _gthis = this;
 		var buttonX = this.menuButtons.length * 65 + 8;
 		var button = new objects_ui_Button(buttonX,0,text,60,this.barHeight);
 		button.bgColorDefault = backend_Colors.container;
 		button.bgColorHovered = backend_Colors.containerHigh;
+		button.bgColorPressed = backend_Colors.buttonPressed;
 		button.set_cameras(this.get_cameras());
 		var dropdown = new objects_ui_MenuDropdown(buttonX,this.barHeight,150);
 		dropdown.set_cameras(this.get_cameras());
+		dropdown._onSubmenuCreated = function(sub) {
+			_gthis._registerSubmenu(sub);
+		};
 		button.onClick = function() {
 			if(_gthis.activeDropdown == dropdown) {
 				dropdown.hide();
@@ -85229,6 +85490,13 @@ objects_ui_MenuBar.prototype = $extend(flixel_group_FlxTypedSpriteGroup.prototyp
 		this.add(dropdown);
 		return dropdown;
 	}
+	,_registerSubmenu: function(sub) {
+		var _gthis = this;
+		sub._onSubmenuCreated = function(child) {
+			_gthis._registerSubmenu(child);
+		};
+		this.add(sub);
+	}
 	,update: function(elapsed) {
 		flixel_group_FlxTypedSpriteGroup.prototype.update.call(this,elapsed);
 		if(flixel_FlxG.mouse._leftButton.current == 2 && this.activeDropdown != null) {
@@ -85243,22 +85511,9 @@ objects_ui_MenuBar.prototype = $extend(flixel_group_FlxTypedSpriteGroup.prototyp
 					break;
 				}
 			}
-			if(!clickedButton && this.activeDropdown != null) {
-				var clickedDropdown = false;
-				var _g = 0;
-				var _g1 = this.activeDropdown.items;
-				while(_g < _g1.length) {
-					var item = _g1[_g];
-					++_g;
-					if(flixel_FlxG.mouse.overlaps(item.bg,this.get_cameras()[0])) {
-						clickedDropdown = true;
-						break;
-					}
-				}
-				if(!clickedDropdown) {
-					this.activeDropdown.hide();
-					this.activeDropdown = null;
-				}
+			if(!clickedButton) {
+				this.activeDropdown.hide();
+				this.activeDropdown = null;
 			}
 		}
 	}
@@ -85341,6 +85596,7 @@ var objects_ui_Slider = function(x,y,width,height,initialValue) {
 	if(width == null) {
 		width = 200;
 	}
+	this.isRainbow = false;
 	this.moving = false;
 	this.onChanged = null;
 	this.stepSize = 0.01;
@@ -85352,22 +85608,33 @@ var objects_ui_Slider = function(x,y,width,height,initialValue) {
 	this.barHeight = height;
 	this.set_value(initialValue);
 	this.barBg = new flixel_FlxSprite();
-	this.barBg.makeGraphic(width,height,backend_Colors.sliderBg);
+	this.barBg.makeGraphic(width,height);
 	this.add(this.barBg);
 	this.barFill = new flixel_FlxSprite();
-	this.barFill.makeGraphic(width,height,backend_Colors.sliderFill);
+	this.barFill.makeGraphic(width,height);
 	this.add(this.barFill);
 	this.handle = new flixel_FlxSprite();
 	this.handle.makeGraphic(2,height,-1);
 	this.add(this.handle);
+	this.updateColors();
 	this.updateHandlePosition();
+	backend_Colors.onThemeChanged.add($bind(this,this.updateColors));
 };
 $hxClasses["objects.ui.Slider"] = objects_ui_Slider;
 objects_ui_Slider.__name__ = "objects.ui.Slider";
 objects_ui_Slider.__super__ = flixel_group_FlxTypedSpriteGroup;
 objects_ui_Slider.prototype = $extend(flixel_group_FlxTypedSpriteGroup.prototype,{
-	makeRainbowGradient: function() {
+	updateColors: function() {
+		if(this.isRainbow) {
+			return;
+		}
+		this.barBg.set_color(backend_Colors.sliderBg);
+		this.barFill.set_color(backend_Colors.sliderFill);
+	}
+	,makeRainbowGradient: function() {
+		this.isRainbow = true;
 		this.barFill.set_visible(false);
+		this.barBg.set_color(-1);
 		this.barBg.makeGraphic(this.barWidth,this.barHeight,0);
 		this.barBg.get_pixels().lock();
 		var _g = 0;
@@ -134025,6 +134292,7 @@ Xml.Comment = 3;
 Xml.DocType = 4;
 Xml.ProcessingInstruction = 5;
 Xml.Document = 6;
+backend_Colors.onThemeChanged = new flixel_util__$FlxSignal_FlxSignal0();
 backend_Colors.surface = -15724528;
 backend_Colors.border = -13224394;
 backend_Colors.container = -15000805;
@@ -134044,6 +134312,7 @@ backend_Colors.overlay = 1811939328;
 backend_Colors.textPrimary = -2368549;
 backend_Colors.textSecondary = -6710887;
 backend_Colors.textDisabled = -10066330;
+backend_Colors.currentTheme = "dark";
 flixel_math_FlxBasePoint.pool = (function($this) {
 	var $r;
 	var x = 0;
