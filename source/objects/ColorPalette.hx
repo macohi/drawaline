@@ -1,18 +1,21 @@
 package objects;
 
-import sys.io.File;
 import lime.utils.Assets;
 import flixel.group.FlxSpriteContainer.FlxTypedSpriteContainer;
 
 using StringTools;
 
-class ColorPalette extends FlxTypedSpriteContainer<FlxSprite> {
+class ColorPalette extends FlxTypedSpriteContainer<PaletteObject> {
 	public var paletteList:Array<String> = [];
 
 	public var palette:String = 'default';
 
-	override public function new(palette:String = 'default', ?x:Float, ?y:Float) {
+	public var onPOClicked:FlxColor -> Void = null;
+
+	override public function new(onPOClicked:(FlxColor -> Void), palette:String = 'default', ?x:Float, ?y:Float) {
 		super(x, y);
+
+		this.onPOClicked = onPOClicked;
 
 		loadPalette(palette);
 	}
@@ -42,7 +45,7 @@ class ColorPalette extends FlxTypedSpriteContainer<FlxSprite> {
 		}
 
 		#if debug
-		File.saveContent('debug/paletteList.txt', paletteList.toString());
+		sys.io.File.saveContent('debug/paletteList.txt', paletteList.toString());
 		#end
 
 		reload();
@@ -59,10 +62,15 @@ class ColorPalette extends FlxTypedSpriteContainer<FlxSprite> {
 			if (FlxColor.fromString(color).alphaFloat < 1)
 				continue;
 
-			var paletteObject:FlxSprite = new FlxSprite().makeGraphic(PALETTE_OBJECT_SIZE, PALETTE_OBJECT_SIZE, FlxColor.fromString(color));
+			var paletteObject:PaletteObject = new PaletteObject(FlxColor.fromString(color), PALETTE_OBJECT_SIZE, PALETTE_OBJECT_SIZE);
 
 			paletteObject.setPosition(PALETTE_OBJECT_SIZE * Math.floor(i % PALETTE_ROW_AMOUNT),
 				PALETTE_OBJECT_SIZE * Math.floor((i / PALETTE_ROW_AMOUNT) % PALETTE_ROW_AMOUNT));
+
+			if (onPOClicked != null)
+				paletteObject.onClicked.add(function() {
+                    onPOClicked(paletteObject.graphicColor);
+				});
 
 			add(paletteObject);
 		}
